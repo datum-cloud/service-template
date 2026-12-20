@@ -16,7 +16,7 @@ on:
 
 jobs:
   validate-kustomize:
-    uses: datum-cloud/actions/.github/workflows/validate-kustomize.yaml@v1.31.0
+    uses: datum-cloud/actions/.github/workflows/validate-kustomize.yaml@v1.35.0
 
   publish-container-image:
     # No point in trying to build the container image if the deployment
@@ -29,7 +29,7 @@ jobs:
       contents: read
       packages: write
       attestations: write
-    uses: datum-cloud/actions/.github/workflows/publish-docker.yaml@v1.31.0
+    uses: datum-cloud/actions/.github/workflows/publish-docker.yaml@v1.35.0
     with:
       image-name: ${{ github.event.repository.name }}
       registry-organization: ${{ github.repository_owner }}
@@ -47,7 +47,7 @@ jobs:
       id-token: write
       contents: read
       packages: write
-    uses: datum-cloud/actions/.github/workflows/publish-kustomize-bundle.yaml@v1.31.0
+    uses: datum-cloud/actions/.github/workflows/publish-kustomize-bundle.yaml@v1.35.0
     with:
       bundle-name: ghcr.io/${{ github.repository }}-kustomize
       bundle-path: config
