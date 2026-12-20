@@ -1,0 +1,8 @@
+# Code owners for service-template itself.
+#
+# When the github-org program in datum-cloud/infra creates a repository from
+# this template, it opens a pull request there that changes this file to name
+# the teams declared as its code owners. Merge that pull request before the
+# first real change, and change ownership later in that config, not here.
+
+* @datum-cloud/platform
